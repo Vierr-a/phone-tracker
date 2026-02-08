@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consent-based phone location sharing for finding lost devices - Privacy-first, permission-required tracking">
+    <title>SafeFind - Ethical Phone Location Sharing</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="page active">
+        <div class="hero-section">
+            <div class="hero-background"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="logo-container">
+                        <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="8" fill="currentColor"/>
+                            <path d="M50 50 L50 20 M50 50 L70 65 M50 50 L30 65" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                        <h1 class="logo-text">SafeFind</h1>
+                    </div>
+                    
+                    <p class="tagline">Lost your phone? Share your location securely.</p>
+                    
+                    <div class="hero-description">
+                        <p>A privacy-first location sharing tool that helps you find your lost device. Your location is only shared when <strong>you explicitly give permission</strong>.</p>
+                    </div>
+
+                    <div class="cta-container">
+                        <button id="startTrackingBtn" class="btn btn-primary">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Share My Location
+                        </button>
+                        <button id="learnMoreBtn" class="btn btn-secondary">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                            How It Works
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                        <h3>Permission Required</h3>
+                        <p>Your browser asks for explicit GPS permission. No hidden tracking.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>Real-Time GPS</h3>
+                        <p>Live location updates using HTML5 Geolocation API.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                                <line x1="2" y1="2" x2="22" y2="22"/>
+                            </svg>
+                        </div>
+                        <h3>No Data Stored</h3>
+                        <p>Nothing is saved permanently. Stop sharing anytime.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                            </svg>
+                        </div>
+                        <h3>Shareable Link</h3>
+                        <p>Generate a unique link to share your location securely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Section -->
+        <div class="privacy-section">
+            <div class="container">
+                <h2 class="section-title">Our Privacy Commitment</h2>
+                
+                <div class="privacy-content">
+                    <div class="privacy-card">
+                        <h3>🔒 What We DON'T Do</h3>
+                        <ul class="privacy-list negative">
+                            <li>Track without permission</li>
+                            <li>Store location history</li>
+                            <li>Share data with third parties</li>
+                            <li>Track by phone number or SIM</li>
+                            <li>Run background tracking</li>
+                        </ul>
+                    </div>
+
+                    <div class="privacy-card">
+                        <h3>✅ What We DO</h3>
+                        <ul class="privacy-list positive">
+                            <li>Request explicit browser permission</li>
+                            <li>Show clear consent warnings</li>
+                            <li>Allow you to stop sharing anytime</li>
+                            <li>Use standard HTML5 Geolocation</li>
+                            <li>Keep you in full control</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="legal-notice">
+                    <p><strong>Legal Notice:</strong> This tool is designed for ethical use only. You must own or have explicit permission to track the device. Unauthorized tracking is illegal and violates privacy laws.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Consent Modal -->
+    <div id="consentModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <svg class="modal-icon warning" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                </svg>
+                <h2>Location Sharing Consent</h2>
+            </div>
+            
+            <div class="modal-body">
+                <p class="modal-intro">Before proceeding, please read and understand:</p>
+                
+                <div class="consent-points">
+                    <div class="consent-point">
+                        <span class="consent-number">1</span>
+                        <div>
+                            <h4>You are about to share your device's location</h4>
+                            <p>Your browser will request permission to access GPS coordinates.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="consent-point">
+                        <span class="consent-number">2</span>
+                        <div>
+                            <h4>This is voluntary and can be stopped</h4>
+                            <p>You can stop sharing at any time by clicking the "Stop Sharing" button.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="consent-point">
+                        <span class="consent-number">3</span>
+                        <div>
+                            <h4>No data is stored permanently</h4>
+                            <p>Location data is only displayed in real-time and not saved to any database.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="consent-point">
+                        <span class="consent-number">4</span>
+                        <div>
+                            <h4>This tool is for ethical use only</h4>
+                            <p>You must own this device or have explicit permission to share its location.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="consent-checkbox">
+                    <label>
+                        <input type="checkbox" id="consentCheck">
+                        <span>I understand and consent to sharing my location</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button id="cancelConsent" class="btn btn-ghost">Cancel</button>
+                <button id="acceptConsent" class="btn btn-primary" disabled>Accept & Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tracking Page -->
+    <div id="trackingPage" class="page">
+        <div class="tracking-container">
+            <div class="tracking-header">
+                <div class="container">
+                    <div class="header-content">
+                        <div class="logo-small">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <circle cx="50" cy="50" r="8" fill="currentColor"/>
+                                <path d="M50 50 L50 20 M50 50 L70 65 M50 50 L30 65" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                            <span>SafeFind</span>
+                        </div>
+                        
+                        <div class="status-badge" id="statusBadge">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Inactive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tracking-content">
+                <div class="container">
+                    <div class="tracking-grid">
+                        <!-- Map Container -->
+                        <div class="map-container">
+                            <div id="map" class="map">
+                                <div class="map-placeholder">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                    <p>Map will appear when tracking starts</p>
+                                </div>
+                            </div>
+                            <div class="map-controls">
+                                <button id="recenterBtn" class="map-btn" title="Recenter Map">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <circle cx="12" cy="12" r="3"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Info Panel -->
+                        <div class="info-panel">
+                            <div class="info-card">
+                                <h3>Location Details</h3>
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <label>Latitude</label>
+                                        <div class="info-value" id="latValue">--</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Longitude</label>
+                                        <div class="info-value" id="lngValue">--</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Accuracy</label>
+                                        <div class="info-value" id="accuracyValue">--</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <label>Last Updated</label>
+                                        <div class="info-value" id="timeValue">--</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <h3>Share Location</h3>
+                                <p class="info-description">Generate a link to share your current location with others.</p>
+                                <div class="share-link-container">
+                                    <input type="text" id="shareLink" class="share-input" readonly placeholder="Link will be generated...">
+                                    <button id="copyLinkBtn" class="btn btn-icon" title="Copy Link">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <p class="info-note">⚠️ Anyone with this link can see your location</p>
+                            </div>
+
+                            <div class="control-buttons">
+                                <button id="refreshBtn" class="btn btn-secondary">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 4 23 10 17 10"/>
+                                        <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                                    </svg>
+                                    Refresh Location
+                                </button>
+                                <button id="stopTrackingBtn" class="btn btn-danger">
+                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <line x1="15" y1="9" x2="9" y2="15"/>
+                                        <line x1="9" y1="9" x2="15" y2="15"/>
+                                    </svg>
+                                    Stop Sharing
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+    </button>
+
+    <!-- Leaflet CSS for map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
